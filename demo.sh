@@ -1,0 +1,2 @@
+echo "Hello World!"
+AWS_ACCESS_KEY="ASDUHAEUR73923MSA9"
